@@ -1,6 +1,6 @@
 ---
 name: catchup
-description: Get oriented in the current project at the start of a session — and validate that reality still matches the record. Reads the newest handoff in thoughts/handoffs/ (or a given path), the active plan, IMPLEMENTATION_PLAN.md, CLAUDE.md, README and git state; verifies the handoff's claims against the actual repo; then reports the state of play, classifies the continuation scenario, and proposes next actions WITHOUT starting any work. Use when the user says "/catchup", "catch me up", "resume from <handoff>", "get oriented", "where are we", or opens a fresh session.
+description: Get oriented in the current project at the start of a session — and validate that reality still matches the record. Reads the newest handoff in thoughts/handoffs/ (or a given path), the active plan, IMPLEMENTATION_PLAN.md, CLAUDE.md, README and git state; verifies the handoff's claims against the actual repo; then reports the state of play, classifies the continuation scenario, and proposes next actions WITHOUT starting any work. Use when the user says "/catchup", "resume from <handoff>", "get oriented", or opens a fresh session and asks where the project stands. Not for "catch me up" said to a relay or orchestrator that has been running work: that is the `catch-me-up` skill.
 ---
 
 # Catch up (orient → validate → propose)
